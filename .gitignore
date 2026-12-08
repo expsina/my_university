@@ -9,12 +9,14 @@
 *.zip
 *.RHistory
 *.RData
+mermaid-filter.err
 .vscode/settings.json
 .venv/
 .env
 library/
+/thesis/bachelor/docs/
+/thesis/master/docs/
+/_build/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
-
-!_shared/custom-reference.docx
