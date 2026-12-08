@@ -36,8 +36,7 @@ bachelor/05_term/data_analysis/
 
 ### Диплом (`thesis/`)
 
-Для `bachelor` и `master` одинаковый набор:
-`text`, `code`, `data`, `figures`, `presentation`, `docs`, `literature`, `pre_degree`.
+В `thesis/` хранится архив бакалаврской ВКР и ведётся работа над магистерской. Структура папок и порядок работы описаны в [thesis/README.md](thesis/README.md).
 
 ### Научные работы (`research/`)
 
