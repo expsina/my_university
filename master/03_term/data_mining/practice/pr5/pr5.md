@@ -16,6 +16,8 @@
 
 Корпус собран и подготовлен скриптом на Python (приложение А): тексты объединены в единый CSV с колонками `rubric`, `title`, `authors`, `journal`, `text`, `word_count`.
 
+Скрипты `load_dataset.py` и `sampling.py` используют папку `data/pr5/` в корне предмета. В ней хранятся распакованный корпус `pa_dataset/`, полный файл `pa_articles.csv` и выборка `pa_articles_sample.csv`.
+
 ## ПОДГОТОВКА ВЫБОРКИ
 
 Полный датасет превышает пользовательскую квоту PolyAnalyst (143 МБ), поэтому выполнено сэмплирование (приложение Б):
@@ -166,11 +168,14 @@
 и файл ~/.kaggle/kaggle.json (API-ключ со страницы kaggle.com -> Settings -> API).
 """
 import os, re, glob, zipfile, unicodedata, shutil, subprocess
+from pathlib import Path
+
 import pandas as pd
 
 DATASET   = "ergkerg/russian-scientific-articles"
-OUT_DIR   = "pa_dataset"          # куда всё складывать
-RESULT    = "pa_articles.csv"     # итоговый файл
+DATA_DIR  = Path(__file__).resolve().parents[2] / "data" / "pr5"
+OUT_DIR   = DATA_DIR / "pa_dataset"
+RESULT    = DATA_DIR / "pa_articles.csv"
 
 def norm(s: str) -> str:
     """Нормализация для сопоставления названий статей с метаданными."""
@@ -266,10 +271,13 @@ print(f"Итоговый файл: {RESULT} ({os.path.getsize(RESULT)} байт)
 """
 import os
 import re
+from pathlib import Path
+
 import pandas as pd
 
-SRC = "pa_articles.csv"
-OUT = "pa_articles_sample.csv"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "pr5"
+SRC = DATA_DIR / "pa_articles.csv"
+OUT = DATA_DIR / "pa_articles_sample.csv"
 
 PER_RUBRIC = 15      # статей на каждую рубрику ГРНТИ
 MAX_WORDS  = 3000    # обрезать текст до N слов

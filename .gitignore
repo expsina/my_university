@@ -14,6 +14,8 @@ mermaid-filter.err
 .venv/
 .env
 library/
+/bachelor/*/*/data/
+/master/*/*/data/
 /thesis/bachelor/docs/
 /thesis/master/docs/
 /_build/

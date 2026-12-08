@@ -7,10 +7,13 @@
 """
 import os
 import re
+from pathlib import Path
+
 import pandas as pd
 
-SRC = "pa_articles.csv"
-OUT = "pa_articles_sample.csv"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "pr5"
+SRC = DATA_DIR / "pa_articles.csv"
+OUT = DATA_DIR / "pa_articles_sample.csv"
 
 PER_RUBRIC = 15      # статей на каждую рубрику ГРНТИ
 MAX_WORDS  = 3000    # обрезать текст до N слов

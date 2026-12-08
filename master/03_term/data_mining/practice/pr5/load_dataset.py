@@ -6,11 +6,14 @@
 и файл ~/.kaggle/kaggle.json (API-ключ со страницы kaggle.com -> Settings -> API).
 """
 import os, re, glob, zipfile, unicodedata, shutil, subprocess
+from pathlib import Path
+
 import pandas as pd
 
 DATASET   = "ergkerg/russian-scientific-articles"
-OUT_DIR   = "pa_dataset"          # куда всё складывать
-RESULT    = "pa_articles.csv"     # итоговый файл
+DATA_DIR  = Path(__file__).resolve().parents[2] / "data" / "pr5"
+OUT_DIR   = DATA_DIR / "pa_dataset"
+RESULT    = DATA_DIR / "pa_articles.csv"
 
 def norm(s: str) -> str:
     """Нормализация для сопоставления названий статей с метаданными."""
