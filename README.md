@@ -9,12 +9,14 @@
 ```sh
 git clone --depth 1 https://github.com/expsina/my_university.git university
 cd university
-uv sync --locked
-uv run --locked nbstripout --install --attributes .gitattributes
-uv run python _shared/build_pr.py --help
+uv run bootstrap.py
 ```
 
-uv подберёт Python 3.13 и создаст `.venv` по [uv.lock](uv.lock). В базовом окружении есть сборка Word и загрузчики магистерской ВКР с DuckDB. Для остальных задач выберите группу из [pyproject.toml](pyproject.toml).
+[Скрипт](bootstrap.py) подберёт Python 3.13 через uv, установит все группы из [uv.lock](uv.lock) в `.venv` и включит nbstripout для этого клона. Если в папке уже есть вручную настроенная `.venv`, сначала сохраните её отдельно. При синхронизации uv удаляет лишние пакеты.
+
+### Выборочная установка
+
+Для базового окружения со сборкой Word и загрузчиками ВКР выполните `uv sync --locked`. Дополнительные группы описаны в [pyproject.toml](pyproject.toml). Для ручной настройки фильтра выполните `uv run --locked nbstripout --install --attributes .gitattributes` из корня проекта.
 
 | Задача | Команда |
 | --- | --- |
@@ -25,7 +27,7 @@ uv подберёт Python 3.13 и создаст `.venv` по [uv.lock](uv.lock
 | [FastAPI и PostgreSQL](master/03_term/architect/practice/pr4/code/README.md) | `uv sync --locked --group api` |
 | Все группы | `uv sync --locked --all-groups` |
 
-Для скрипта перейдите в каталог работы и выполните, например, `uv run --group science python pr3.py`. В редакторе выберите интерпретатор из корневой `.venv`. Повторный `uv sync` удаляет пакеты невыбранных групп. Если в папке уже есть вручную настроенная `.venv`, сначала сохраните её отдельно.
+Для скрипта перейдите в каталог работы и выполните, например, `uv run --group science python pr3.py`. В редакторе выберите интерпретатор из корневой `.venv`. Повторный `uv sync` удаляет пакеты невыбранных групп.
 
 Для сборки `annoy` в группе ноутбуков может понадобиться компилятор C++ (на macOS — Command Line Tools). Для [сборки Word](_shared/docx/README.md) отдельно установите Pandoc и перенесите локальные шаблоны. Для Wordstat заполните `YANDEX_API_KEY` и `YANDEX_FOLDER_ID` в локальном `.env`. Для Kaggle настройте учётные данные отдельно.
 
@@ -33,7 +35,7 @@ uv подберёт Python 3.13 и создаст `.venv` по [uv.lock](uv.lock
 
 ### Ноутбуки и Git
 
-Команда `nbstripout --install` из быстрого старта нужна один раз в каждом клоне. Git хранит настройки фильтра локально. После пересоздания окружения или переноса папки повторите установку из корня проекта.
+Git хранит настройки фильтра локально. Запустите `uv run bootstrap.py` один раз в каждом клоне и повторите после переноса папки или пересоздания окружения.
 
 При `git add` фильтр убирает вывод ячеек и счётчики выполнения из копии для коммита. На диске результаты остаются до перезаписи ноутбука, например при переключении ветки. Сохраняйте важные результаты отдельно. Проверить настройку можно командой `uv run --locked nbstripout --status`.
 
