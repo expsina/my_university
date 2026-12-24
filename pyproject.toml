@@ -1,0 +1,29 @@
+[project]
+name = "university"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "beautifulsoup4", "duckdb>=1.4,<2", "pyarrow", "python-dotenv",
+    "requests", "urllib3", "pyyaml>=6", "python-docx", "docxtpl", "docxcompose",
+]
+
+[dependency-groups]
+api = [
+    "fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6", "psycopg[binary]>=3.1",
+    "httpx>=0.27,<0.29", "pytest>=8", "openapi-spec-validator>=0.7,<0.8",
+]
+science = [
+    "numpy", "pandas<3", "matplotlib", "scipy", "sympy", "networkx",
+    "openpyxl", "xlrd", "numba", "gmsh", "line-profiler", "memory-profiler",
+]
+datasets = [{include-group = "science"}, "datasets", "kaggle"]
+notebooks = [
+    {include-group = "science"}, "jupyterlab", "ipykernel", "pillow", "plotly",
+    "seaborn", "scikit-learn<1.8", "statsmodels", "imbalanced-learn",
+    "factor-analyzer", "apriori-python", "efficient-apriori", "fpgrowth-py",
+    "pacmap", "trimap", "umap-learn",
+]
+neural = [{include-group = "notebooks"}, "torch", "opencv-python-headless<5"]
+
+[tool.uv]
+package = false

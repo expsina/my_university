@@ -54,8 +54,8 @@ ORDER BY observed_until DESC;
 Команды выполняются из корня репозитория. Первая нужна при установке окружения.
 
 ```sh
-.venv/bin/python -m pip install -r thesis/master/code/warehouse/requirements.txt
-.venv/bin/python thesis/master/code/warehouse/load.py
+uv sync --locked
+uv run python thesis/master/code/warehouse/load.py
 ```
 
 Загрузчик добавляет новые завершённые выгрузки. Уже обработанные манифесты пропускаются. Если файл пропал или число строк отличается от манифеста, вставки по этой выгрузке откатываются целиком. Тестовую базу можно создать отдельно через `--db /путь/к/файлу.duckdb`. Для данных с другого диска укажите `--raw-dir`.

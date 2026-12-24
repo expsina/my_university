@@ -529,7 +529,7 @@ $f_{\varnothing}$ — модель, использующая только соб
   Получить: https://yandex.cloud/ru/docs/search-api/
   (Старый путь через Яндекс.Директ сейчас считается устаревшим —
   вся функциональность перенесена в Yandex Cloud Search API v2.)
-- Установить зависимости: pip install requests --break-system-packages
+- Установить зависимости: uv sync --locked
 """
 
 import os
@@ -542,8 +542,8 @@ try:
     load_dotenv()  # подхватывает переменные из .env в текущей директории
 except ImportError:
     print(
-        "Подсказка: установи python-dotenv (pip install python-dotenv "
-        "--break-system-packages), чтобы .env читался автоматически. "
+        "Подсказка: установи python-dotenv (uv sync "
+        "--locked), чтобы .env читался автоматически. "
         "Пока используются только реальные переменные окружения."
     )
 

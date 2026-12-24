@@ -194,7 +194,7 @@ INV-7 (идемпотентность во времени) и INV-8 (точно�
 
 ## 4. Целевая платформа (PSM)
 
-**Платформа: Python 3.12 + FastAPI + PostgreSQL 16.** Выбор объясняется практикой: команда состоит из дата-инженеров, Python и PostgreSQL — стандартный стек для них; всё это open-source (ограничение ОГР-3 из ПР №2).
+**Платформа: Python 3.13 + FastAPI + PostgreSQL 16.** Выбор объясняется практикой: команда состоит из дата-инженеров, Python и PostgreSQL — стандартный стек для них; всё это open-source (ограничение ОГР-3 из ПР №2).
 
 | Качество | Цель | Как обеспечивается / проверяется |
 | --- | --- | --- |
@@ -568,7 +568,7 @@ flowchart TB
 **Команда запуска** (из корня проекта):
 
 ```bash
-python generator/generate.py
+uv run --group api python generator/generate.py
 ```
 
 Вывод генератора:
@@ -591,7 +591,7 @@ generated gen/__init__.py
 **Команда:**
 
 ```bash
-pytest -v
+uv run --group api python -m pytest -v
 ```
 
 **Результат (реальный запуск, PostgreSQL 16):**
@@ -720,11 +720,11 @@ OCL-выражения записаны в модели рядом с текст
 Подробно — в `README.md` внутри архива. Кратко:
 
 ```bash
-pip install -r requirements.txt
+uv sync --locked --group api
 createdb pw4                      # PostgreSQL 16, пользователь pw4 с паролем pw4
-python generator/generate.py      # генерация в gen/
-pytest -v                         # применяет миграцию к чистой схеме и запускает проверки
-uvicorn app.main:app              # запуск API (нужна база с применённой миграцией)
+uv run --group api python generator/generate.py      # генерация в gen/
+uv run --group api python -m pytest -v                         # применяет миграцию к чистой схеме и запускает проверки
+uv run --group api uvicorn app.main:app              # запуск API (нужна база с применённой миграцией)
 ```
 
 Строка подключения задаётся переменной `PW4_DSN` (по умолчанию `postgresql://pw4:pw4@localhost/pw4`). Тесты пересоздают схему `public` в указанной базе — не указывайте рабочую базу.

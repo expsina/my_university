@@ -7,8 +7,8 @@
 Команды выполняются из корня репозитория. `--basket` собирает IMOEX, отраслевые индексы MOEXOG (нефть и газ), MOEXFN (финансы), MOEXMM (металлы и добыча), MOEXCN (потребительский сектор) и индекс государственных облигаций RGBI. Для отдельного индекса указываем `--instrument`, для нескольких повторяем этот флаг. Без обоих флагов загружается IMOEX.
 
 ```sh
-.venv/bin/python thesis/master/code/collect_moex.py --from 2026-11-01 --till 2026-11-30 --basket
-.venv/bin/python thesis/master/code/warehouse/load.py
+uv run python thesis/master/code/collect_moex.py --from 2026-11-01 --till 2026-11-30 --basket
+uv run python thesis/master/code/warehouse/load.py
 ```
 
 Ответы сохраняются в `data/raw/moex/<время запуска>/` отдельно для каждого индекса. В `manifest.json` видны запрошенный период, диапазон полученных торговых дат, число строк и состояние выгрузки. Сборщик следует курсору `history.cursor` и проверяет смещения, общий счётчик, уникальность дат и наличие числового значения `CLOSE`. Если API вернул ноль строк, выгрузка помечается как `empty`. Торговые даты берём из ISS.

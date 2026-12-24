@@ -6,7 +6,7 @@
 
 Запуск:
     pandoc -o ref_default.docx --print-default-data-file reference.docx
-    python3 make_reference.py ref_default.docx reference.docx
+    uv run python make_reference.py ref_default.docx reference.docx
 
 Все числа, которые обычно различаются между вузами, вынесены в блок НАСТРОЙКИ.
 """

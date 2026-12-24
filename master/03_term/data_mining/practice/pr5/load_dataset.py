@@ -2,7 +2,7 @@
 """
 Сборка датасета "Rus scientific articles" (Kaggle: ergkerg/russian-scientific-articles)
 в единый CSV-файл для загрузки в PolyAnalyst.
-Требуется: pip install kaggle pandas
+Требуется: uv sync --locked --group datasets
 и файл ~/.kaggle/kaggle.json (API-ключ со страницы kaggle.com -> Settings -> API).
 """
 import os, re, glob, zipfile, unicodedata, shutil, subprocess

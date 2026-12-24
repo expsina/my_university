@@ -1,0 +1,444 @@
+_shared/latex_symbols.pdf
+admission/phd/exams/1_2_1_ИИиМО.pdf
+admission/phd/exams/2_3_4_УвОС.pdf
+admission/phd/portfolio/portfolio_2026.pdf
+bachelor/05_term/data_analysis/practice/pr4/text.pdf
+bachelor/05_term/data_analysis/practice/pr5/text.pdf
+bachelor/05_term/data_analysis/practice/pr6/text.pdf
+bachelor/05_term/stat_multidimensional/IMG_2847.JPG
+bachelor/05_term/stat_multidimensional/дисп_анализ_однофактор.xls
+bachelor/05_term/stat_multidimensional/кр/corr.png
+bachelor/05_term/stat_multidimensional/кр/vif.png
+bachelor/05_term/stat_multidimensional/творческое/1.png
+bachelor/05_term/stat_multidimensional/творческое/2.png
+bachelor/05_term/stat_multidimensional/творческое/3.png
+bachelor/05_term/stat_multidimensional/творческое/4.png
+bachelor/05_term/stat_non_numeric/practice/creative_work/presentation.pdf
+bachelor/05_term/stat_population/анал_задание.pdf
+bachelor/05_term/stat_population/билеты_28-36.pdf
+bachelor/05_term/stat_population/графики/динамика_вол_даг.png
+bachelor/05_term/stat_population/графики/ест_прирост.png
+bachelor/05_term/stat_population/графики/коэф_мигр.png
+bachelor/05_term/stat_population/графики/пир_вол_2006.png
+bachelor/05_term/stat_population/графики/пир_вол_2022.png
+bachelor/05_term/stat_population/графики/пир_даг_2006.png
+bachelor/05_term/stat_population/графики/пир_даг_2022.png
+bachelor/05_term/stat_population/графики/прод_жизни.png
+bachelor/05_term/stat_population/графики/род_на_1000.png
+bachelor/05_term/stat_population/графики/темп_вол_даг.png
+bachelor/05_term/stat_population/графики/умер_на_1000.png
+bachelor/05_term/stat_population/графики/числ_род.png
+bachelor/05_term/stat_population/графики/число_род.png
+bachelor/05_term/stat_population/графики/число_умерших.png
+bachelor/05_term/stat_sectors/scheme.png
+bachelor/05_term/stat_sectors/туризм/доклад/Диаграмма1.crtx
+bachelor/05_term/stat_sectors/туризм/доклад/графики/доход_турфирм.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/доходы_гостиниц.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/доходы_коллективных_средств.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/доходы_курортов.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/египет.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/испания.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/турция.png
+bachelor/05_term/stat_sectors/туризм/доклад/графики/число_турпакетов.png
+bachelor/05_term/stat_sectors/туризм/доклад/туризм_вологодская_обл.pdf
+bachelor/05_term/stat_sectors/туризм_задание.pdf
+bachelor/05_term/term_paper/КР_Константинов_И_С.pdf
+bachelor/05_term/term_paper/вшэ/2010.pdf
+bachelor/05_term/term_paper/вшэ/2014.pdf
+bachelor/05_term/term_paper/вшэ/2015.pdf
+bachelor/05_term/term_paper/вшэ/2016.pdf
+bachelor/05_term/term_paper/вшэ/2017.pdf
+bachelor/05_term/term_paper/вшэ/2018.pdf
+bachelor/05_term/term_paper/вшэ/2019.pdf
+bachelor/05_term/term_paper/вшэ/2020.PDF
+bachelor/05_term/term_paper/вшэ/2021.pdf
+bachelor/05_term/term_paper/вшэ/2022.pdf
+bachelor/05_term/term_paper/графики/вдс_ввп.png
+bachelor/05_term/term_paper/графики/вдс_темп.png
+bachelor/05_term/term_paper/графики/иморт_прогноз.png
+bachelor/05_term/term_paper/графики/имп_2030.png
+bachelor/05_term/term_paper/графики/импорт_темп.png
+bachelor/05_term/term_paper/графики/инвестиции_темп.png
+bachelor/05_term/term_paper/графики/корр.png
+bachelor/05_term/term_paper/графики/раб_доля.png
+bachelor/05_term/term_paper/графики/раб_темп_прироста.png
+bachelor/05_term/term_paper/графики/число_организаций.png
+bachelor/05_term/term_paper/графики/эксп_2030.png
+bachelor/05_term/term_paper/графики/экспорт_прогноз.png
+bachelor/05_term/term_paper/графики/экспорт_темп.png
+bachelor/05_term/term_paper/кр_константинов/КР_Константинов_И_С.pdf
+bachelor/05_term/term_paper/план_кр/Eo8f_CYUO_I.jpg
+bachelor/05_term/term_paper/план_кр/YTCYz5tMTrg.jpg
+bachelor/05_term/term_paper/статьи/analiz-i-vyyavlenie-perspektiv-razvitiya-rossiyskogo-rynka-infokommunikatsionnyh-tehnologiy.pdf
+bachelor/05_term/term_paper/статьи/faktory-rezultaty-i-perspektivy-razvitiya-tsifrovoy-ekonomiki-na-regionalnom-urovne.pdf
+bachelor/05_term/term_paper/статьи/napravleniya-razvitiya-tsifrovoy-ekonomiki-i-tsifrovyh-tehnologiy-v-rossiyskoy-federatsii.pdf
+bachelor/05_term/term_paper/статьи/perspektivy-razvitiya-informatsionno-kommunikatsionnyh-tehnologiy-v-voronezhskoy-oblasti.pdf
+bachelor/05_term/term_paper/статьи/razvitie-informatsionnogo-obschestva-v-rf-problemy-i-perspektivy.pdf
+bachelor/05_term/term_paper/статьи/sostoyanie-i-rol-informatsionno-kommunikatsionnyh-tehnologiy-v-ekonomike-regionov-rossii.pdf
+bachelor/05_term/term_paper/статьи/tendentsii-razvitiya-ikt-v-rossii-fenomen-informatsionnogo-neravenstva-v-regionah.pdf
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.34.55.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.34.56.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.34.58.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.34.59.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.00.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.01.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.02.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.03.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.04.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.05.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.06.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.07.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.09.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.10.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.11.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.12.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.13.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.14.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.15.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.16.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.17.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.18.jpeg
+bachelor/05_term/term_paper/фото_лекции/photo_2023-11-11 08.35.19.jpeg
+bachelor/06_term/analytic_paper/1.png
+bachelor/06_term/analytic_paper/УСБО_01_21_КонстантиновИС.pdf
+bachelor/06_term/analytic_paper/доки/Grafik_NIR.pdf
+bachelor/06_term/analytic_paper/доки/Titul.pdf
+bachelor/06_term/analytic_paper/доки/Zadanie_NIR.pdf
+bachelor/06_term/forecasting/lectures/esenin_lectures.pdf
+bachelor/06_term/stat_business/1/карт/дек_уд_вес.png
+bachelor/06_term/stat_business/1/карт/изм_уд_вес.png
+bachelor/06_term/stat_business/1/карт/темп_прирост.png
+bachelor/06_term/stat_business/1/карт/янв_уд_вес.png
+bachelor/06_term/stat_business/3_1/1.png
+bachelor/06_term/stat_business/3_1/3_1.pdf
+bachelor/06_term/stat_business/3_2/3_2.pdf
+bachelor/06_term/stat_business/4_1/4_1.pdf
+bachelor/06_term/stat_business/4_2/4_2.pdf
+bachelor/06_term/stat_business/5_1/5_1.pdf
+bachelor/06_term/stat_business/5_2/5_2.pdf
+bachelor/06_term/stat_business/7/7.pdf
+bachelor/06_term/stat_business/8/8.pdf
+bachelor/06_term/stat_business/9/9.pdf
+bachelor/06_term/stat_multidimensional/casework/dendro.png
+bachelor/06_term/stat_multidimensional/casework/media/image1.png
+bachelor/06_term/stat_multidimensional/casework/media/image2.png
+bachelor/06_term/stat_multidimensional/casework/media/image3.png
+bachelor/06_term/stat_multidimensional/casework/media/image4.png
+bachelor/06_term/stat_multidimensional/casework/scatter.png
+bachelor/06_term/stat_multidimensional/casework/scatter_k_means.png
+bachelor/06_term/stat_multidimensional/casework/stones.png
+bachelor/06_term/stat_multidimensional/cluster_analyze/companies_dendrogram.png
+bachelor/06_term/stat_social/research/presentation.pdf
+bachelor/06_term/term_paper/code/bogdanov/Group1.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/0s.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/1s.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/2s.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/3s.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/4s.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/Group1.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/Group1_1.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/kmeans_pc1_clust_boxs.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/kmeans_pc2_clust_boxs.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/ward_pc1_clust_boxs.png
+bachelor/06_term/term_paper/code/bogdanov/boxplots/ward_pc2_clust_boxs.png
+bachelor/06_term/term_paper/code/bogdanov/kmeans_scatter.png
+bachelor/06_term/term_paper/code/bogdanov/kmeans_scatter_clusters.png
+bachelor/06_term/term_paper/code/bogdanov/stones_scree.png
+bachelor/06_term/term_paper/code/bogdanov/ward_dendro.png
+bachelor/06_term/term_paper/code/bogdanov/ward_scatter.png
+bachelor/06_term/term_paper/code/bogdanov/ward_scatter_clusters.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/0s.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/1s.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/2s.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/3s.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/4s.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/5s.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/kmeans_pc1_clust_boxs.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/kmeans_pc2_clust_boxs.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/ward_pc1_clust_boxs.png
+bachelor/06_term/term_paper/code/chigirin/boxplots/ward_pc2_clust_boxs.png
+bachelor/06_term/term_paper/code/chigirin/kmeans_scatter.png
+bachelor/06_term/term_paper/code/chigirin/kmeans_scatter_clusters.png
+bachelor/06_term/term_paper/code/chigirin/stones_scree.png
+bachelor/06_term/term_paper/code/chigirin/ward_dendro.png
+bachelor/06_term/term_paper/code/chigirin/ward_scatter.png
+bachelor/06_term/term_paper/code/chigirin/ward_scatter_clusters.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/0s.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/1s.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/2s.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/3s.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/4s.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/Group1.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/Group1_1.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/kmeans_pc1_clust_boxs.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/kmeans_pc2_clust_boxs.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/ward_pc1_clust_boxs.png
+bachelor/06_term/term_paper/code/konstantinov/boxplots/ward_pc2_clust_boxs.png
+bachelor/06_term/term_paper/code/konstantinov/kmeans_scatter.png
+bachelor/06_term/term_paper/code/konstantinov/kmeans_scatter_clusters.png
+bachelor/06_term/term_paper/code/konstantinov/stones_scree.png
+bachelor/06_term/term_paper/code/konstantinov/ward_dendro.png
+bachelor/06_term/term_paper/code/konstantinov/ward_scatter.png
+bachelor/06_term/term_paper/code/konstantinov/ward_scatter_clusters.png
+bachelor/06_term/term_paper/Константинов/graphs/box_gov_income.png
+bachelor/06_term/term_paper/Константинов/graphs/box_median_income.png
+bachelor/06_term/term_paper/Константинов/graphs/boxplot_culture.png
+bachelor/06_term/term_paper/Константинов/graphs/boxplot_median_income.png
+bachelor/06_term/term_paper/Константинов/graphs/gini_coef.png
+bachelor/06_term/term_paper/Константинов/graphs/poor_level.png
+bachelor/06_term/term_paper/Константинов/graphs/real_income.png
+bachelor/06_term/term_paper/Константинов/graphs/struct_income.png
+bachelor/06_term/term_paper/Константинов/profile_cluster.png
+bachelor/06_term/term_paper/Константинов/КонстантиновИС_УСБО_01_21_КурсоваяМСМ.pdf
+bachelor/06_term/term_paper/Константинов/МИНОБРНАУКИ РОССИИ.pdf
+bachelor/06_term/term_paper/Константинов/РЕГИОНЫ_РФ.pdf
+bachelor/06_term/term_paper/Константинов/тит_лист_константинов.pdf
+bachelor/07_term/applied_analytics/.ipynb_checkpoints/7_8-checkpoint.ipynb
+bachelor/07_term/applied_analytics/practice/pr3/Кейс №3-1.pdf
+bachelor/07_term/applied_analytics/practice/pr4/.ipynb_checkpoints/7_8-checkpoint.ipynb
+bachelor/07_term/applied_analytics/practice/pr5/.ipynb_checkpoints/Константинов_И_С_УСБО_01_21_9_10-checkpoint.ipynb
+bachelor/07_term/applied_analytics/practice/pr5/login_logs.csv
+bachelor/07_term/applied_analytics/practice/pr6/9_10_vis_d.csv
+bachelor/07_term/applied_analytics/practice/pr6/data.csv
+bachelor/07_term/applied_analytics/practice/pr6/final_d.csv
+bachelor/07_term/applied_analytics/practice/pr7/task_text.pdf
+bachelor/07_term/data_visualization/practice/pr5/dashboard_9_10.png
+bachelor/07_term/econometrics/11_29.gretl
+bachelor/07_term/econometrics/22_11.gretl
+bachelor/07_term/econometrics/22_11_2.gretl
+bachelor/07_term/econometrics/дз/12_06.xls
+bachelor/07_term/econometrics/кейс_2/case_2.gretl
+bachelor/07_term/econometrics/кейс_3/Константинов_И_С.pdf
+bachelor/07_term/econometrics/регр_нефть.xls
+bachelor/07_term/finance_report/casework/константинов/фосагро/Бухгалтерский баланс на 31.12.2023 г..pdf
+bachelor/07_term/finance_report/casework/константинов/фосагро/Отчет о движении денежных средств.pdf
+bachelor/07_term/finance_report/casework/константинов/фосагро/Отчет о финансовых результатах.pdf
+bachelor/07_term/finance_report/casework/константинов/фосагро/Отчет об изменениях капитала.pdf
+bachelor/07_term/finance_report/casework/константинов/фосагро/Пояснения к бухгалтерской (финансовой) отчетности за 2023 г..pdf
+bachelor/07_term/finance_report/casework/константинов/фосагро/Расчет стоимости чистых активов.pdf
+bachelor/07_term/stat_risk/practice/pr09/Практические занятия_Статистический анализ рисков_Тема-10-1.pdf
+bachelor/07_term/stat_risk/practice/pr10/Практические занятия_Статистический анализ рисков_Тема-16.pdf
+bachelor/07_term/stat_risk/practice/pr11/ПК_Статистический анализ рисков_Тема-14.pdf
+bachelor/07_term/stat_risk/practice/pr13/Практические занятия_Статистический анализ рисков_Тема-15.pdf
+master/01_term/hardware_software_dev/labs/Константинов_И_С_ИММО_01_25_лаб_раб.pdf
+master/01_term/hardware_software_dev/practice/отчет_программно_аппаратное_обеспечение.pdf
+master/01_term/intellectual_technologies/datasets/mammoth.csv
+master/01_term/intellectual_technologies/datasets/test.csv
+master/01_term/intellectual_technologies/exam/questions.pdf
+master/01_term/intellectual_technologies/practice/pr1/methodic_book.pdf
+master/01_term/intellectual_technologies/practice/pr1/retake/rules_comparison.png
+master/01_term/intellectual_technologies/practice/pr1/retake/rules_scatter.png
+master/01_term/intellectual_technologies/practice/pr1/retake/time_comparison.png
+master/01_term/intellectual_technologies/practice/pr1/task.pdf
+master/01_term/intellectual_technologies/practice/pr2/task.pdf
+master/01_term/intellectual_technologies/practice/pr3/text_3.pdf
+master/01_term/intellectual_technologies/practice/pr4/Интеллектуальные системы и технологии. Практическая работа 7-8.pdf
+master/01_term/intellectual_technologies/practice/pr5/Интеллектуальные системы и технологии. Практическая работа 9-10.pdf
+master/01_term/intellectual_technologies/practice/pr6/Интеллектуальные системы и технологии. Практическая работа 11-12.pdf
+master/01_term/intellectual_technologies/practice/pr7/Интеллектуальные системы и технологии. Практическая работа 13-16.pdf
+master/01_term/professional_orientation/practice/presentation/развитие_иад.pdf
+master/02_term/data_analysis/practice/pr1/pr1_text.pdf
+master/02_term/data_analysis/practice/pr2/pr2_text.pdf
+master/02_term/data_analysis/practice/pr3/pr3_text.pdf
+master/02_term/data_analysis/practice/pr4/pr4_text.pdf
+master/02_term/data_analysis/practice/pr5/pr5_text.pdf
+master/02_term/data_analysis/practice/pr6/pr6_text.pdf
+master/02_term/data_warehouse/practice/pr5/img/image1.png
+master/02_term/data_warehouse/practice/pr5/img/image2.png
+master/02_term/data_warehouse/practice/pr5/img/image3.png
+master/02_term/data_warehouse/practice/pr5/img/image4.png
+master/02_term/data_warehouse/practice/pr5/img/image5.png
+master/02_term/data_warehouse/practice/pr5/img/image6.png
+master/02_term/data_warehouse/practice/pr5/img/image7.png
+master/02_term/data_warehouse/practice/pr5/Практика_5.pdf
+master/02_term/data_warehouse/practice/pr6/Практика_6.pdf
+master/02_term/data_warehouse/practice/pr7/Практика_7.pdf
+master/02_term/data_warehouse/practice/pr8/Практика_8_v2.pdf
+master/02_term/english/practice/article.pdf
+master/02_term/english/practice/article_translate.pdf
+master/02_term/english/practice/letter_to_hr.pdf
+master/02_term/english/practice/resume.pdf
+master/02_term/nonlinear_dynamic/lectures/lectures.pdf
+master/02_term/nonlinear_dynamic/lectures/presentations.pdf
+master/02_term/nonlinear_dynamic/practice/practice.pdf
+master/02_term/term_paper/instructions.pdf
+master/02_term/term_paper/media/image1.png
+master/02_term/term_paper/media/image10.png
+master/02_term/term_paper/media/image11.png
+master/02_term/term_paper/media/image12.png
+master/02_term/term_paper/media/image13.png
+master/02_term/term_paper/media/image14.png
+master/02_term/term_paper/media/image15.png
+master/02_term/term_paper/media/image16.png
+master/02_term/term_paper/media/image17.png
+master/02_term/term_paper/media/image18.png
+master/02_term/term_paper/media/image19.png
+master/02_term/term_paper/media/image2.png
+master/02_term/term_paper/media/image20.png
+master/02_term/term_paper/media/image21.png
+master/02_term/term_paper/media/image22.png
+master/02_term/term_paper/media/image23.png
+master/02_term/term_paper/media/image24.png
+master/02_term/term_paper/media/image25.png
+master/02_term/term_paper/media/image26.png
+master/02_term/term_paper/media/image27.png
+master/02_term/term_paper/media/image28.png
+master/02_term/term_paper/media/image29.png
+master/02_term/term_paper/media/image3.png
+master/02_term/term_paper/media/image30.png
+master/02_term/term_paper/media/image31.png
+master/02_term/term_paper/media/image32.png
+master/02_term/term_paper/media/image33.png
+master/02_term/term_paper/media/image34.png
+master/02_term/term_paper/media/image35.png
+master/02_term/term_paper/media/image36.png
+master/02_term/term_paper/media/image37.png
+master/02_term/term_paper/media/image38.png
+master/02_term/term_paper/media/image39.png
+master/02_term/term_paper/media/image4.png
+master/02_term/term_paper/media/image40.png
+master/02_term/term_paper/media/image41.png
+master/02_term/term_paper/media/image42.png
+master/02_term/term_paper/media/image43.png
+master/02_term/term_paper/media/image44.png
+master/02_term/term_paper/media/image45.png
+master/02_term/term_paper/media/image46.png
+master/02_term/term_paper/media/image47.png
+master/02_term/term_paper/media/image48.png
+master/02_term/term_paper/media/image49.png
+master/02_term/term_paper/media/image5.png
+master/02_term/term_paper/media/image6.png
+master/02_term/term_paper/media/image7.png
+master/02_term/term_paper/media/image8.png
+master/02_term/term_paper/media/image9.png
+master/02_term/term_paper/Курсовая_работа_МАД_Константинов_И_С.pdf
+master/02_term/term_paper/шаблон_титульник.pdf
+master/03_term/architect/exam/Вопросы к промеж.атт_АПиРПС_22-23.pdf
+master/03_term/architect/practice/pr2/Теоретический конспект к практической работе 2.pdf
+master/03_term/architect/practice/pr3/Практическая работа 3.pdf
+master/03_term/architect/practice/pr3/Теоретический конспект к практической работе 3.pdf
+master/03_term/architect/practice/pr4/docs/theory.pdf
+master/03_term/architect/practice/pr5/docs/Практическая работа 5.pdf
+master/03_term/architect/practice/pr5/docs/Теоретический конспект к практической работе 5.pdf
+master/03_term/architect/practice/pr6/docs/Практическая работа 6.pdf
+master/03_term/data_mining/practice/pr4/geo_sent.csv
+master/03_term/data_mining/practice/pr4/geo_train.csv
+master/03_term/data_mining/practice/pr4/screens/01_project_scheme.png
+master/03_term/data_mining/practice/pr4/screens/02_phrases_table.png
+master/03_term/data_mining/practice/pr4/screens/03_phrases_cloud.png
+master/03_term/data_mining/practice/pr4/screens/04_phrases_stats.png
+master/03_term/data_mining/practice/pr4/screens/05_bow_table.png
+master/03_term/data_mining/practice/pr4/screens/06_bow_cloud.png
+master/03_term/data_mining/practice/pr4/screens/07_bow_stats.png
+master/03_term/data_mining/practice/pr4/screens/08_svm_efficiency.png
+master/03_term/data_mining/practice/pr4/screens/09_svm_confusion.png
+master/03_term/data_mining/practice/pr4/screens/10_svm_roc.png
+master/03_term/data_mining/practice/pr4/screens/11_catboost_efficiency.png
+master/03_term/data_mining/practice/pr4/screens/12_catboost_text_tab.png
+master/03_term/data_mining/practice/pr4/screens/12_catboost_text_tab_lexemes.png
+master/03_term/data_mining/practice/pr4/screens/13_catboost_confusion.png
+master/03_term/data_mining/practice/pr4/screens/14_catboost_roc.png
+master/03_term/data_mining/practice/pr4/screens/15_bayes_efficiency.png
+master/03_term/data_mining/practice/pr4/screens/16_bayes_text_tab.png
+master/03_term/data_mining/practice/pr4/screens/16_bayes_text_tab_lexemes.png
+master/03_term/data_mining/practice/pr4/screens/17_bayes_confusion.png
+master/03_term/data_mining/practice/pr4/screens/18_bayes_roc.png
+master/03_term/data_mining/practice/pr4/screens/19_sentiment_tonalities.png
+master/03_term/data_mining/practice/pr4/screens/20_sentiment_texts.png
+master/03_term/data_mining/practice/pr5/img/1.png
+master/03_term/data_mining/practice/pr5/img/10.png
+master/03_term/data_mining/practice/pr5/img/11.png
+master/03_term/data_mining/practice/pr5/img/2.png
+master/03_term/data_mining/practice/pr5/img/3.png
+master/03_term/data_mining/practice/pr5/img/4.png
+master/03_term/data_mining/practice/pr5/img/5.png
+master/03_term/data_mining/practice/pr5/img/6.png
+master/03_term/data_mining/practice/pr5/img/7.png
+master/03_term/data_mining/practice/pr5/img/8.png
+master/03_term/data_mining/practice/pr5/img/9.png
+master/03_term/data_mining/practice/pr5/img/Снимок экрана — 2026-12-02 в 10.50.13.png
+master/03_term/data_mining/practice/practises.pdf
+master/03_term/data_mining/project/img/aggregate_by_reader.jpg
+master/03_term/data_mining/project/img/dataset.jpg
+master/03_term/data_mining/project/img/h1_pred_vs_real.jpg
+master/03_term/data_mining/project/img/h1_regression_accuracy.jpg
+master/03_term/data_mining/project/img/h1_regression_model.jpg
+master/03_term/data_mining/project/img/h1_terms.jpg
+master/03_term/data_mining/project/img/h2_segment_regression.jpg
+master/03_term/data_mining/project/img/kmeans_settings.jpg
+master/03_term/data_mining/project/img/language_detection.jpg
+master/03_term/data_mining/project/img/lexicon_critic.jpg
+master/03_term/data_mining/project/img/lexicon_emotional.jpg
+master/03_term/data_mining/project/img/scenario_part1.jpg
+master/03_term/data_mining/project/img/scenario_part2.jpg
+master/03_term/data_mining/project/img/sentiment_by_rating_abs.jpg
+master/03_term/data_mining/project/img/sentiment_by_rating_share.jpg
+master/03_term/data_mining/project/img/sentiment_count_by_rating.jpg
+master/03_term/data_mining/project/img/text_metrics_result.jpg
+master/03_term/data_mining/project/img/text_tonality_settings.jpg
+master/03_term/data_mining/project/img/tonality_inversion_examples.jpg
+master/03_term/math_modeling/lectures/urchenkov_lectures/1.pdf
+master/03_term/math_modeling/lectures/urchenkov_lectures/2.pdf
+master/03_term/math_modeling/practice/pr1/1.pdf
+master/03_term/math_modeling/practice/pr1/img/convergence.png
+master/03_term/math_modeling/practice/pr1/img/grid_nodes.png
+master/03_term/math_modeling/practice/pr1/img/stage_b_comparison.png
+master/03_term/math_modeling/practice/pr1/img/stage_d_error.png
+master/03_term/math_modeling/practice/pr1/img/stage_d_error_mu.png
+master/03_term/math_modeling/practice/pr1/img/stage_d_exact.png
+master/03_term/math_modeling/practice/pr1/img/stage_d_noise.png
+master/03_term/math_modeling/practice/pr1/img/stage_d_tikhonov.png
+master/03_term/math_modeling/practice/pr2/img/cell_centers.png
+master/03_term/math_modeling/practice/pr2/img/contrast_comparison.png
+master/03_term/math_modeling/practice/pr2/img/grid_convergence.png
+master/03_term/math_modeling/practice/pr2/img/incident_field.png
+master/03_term/math_modeling/practice/pr2/img/receiver_field.png
+master/03_term/math_modeling/practice/pr2/img/total_field.png
+master/03_term/math_modeling/practice/pr2/text.pdf
+master/03_term/math_modeling/practice/pr3/img/geometry.png
+master/03_term/math_modeling/practice/pr3/img/mesh_comparison.png
+master/03_term/math_modeling/practice/pr3/img/temperature_flux.png
+master/03_term/math_modeling/practice/pr3/plate_h010.npz
+master/03_term/math_modeling/practice/pr3/Практическая работа №3 двумерная триангуляция.pdf
+master/03_term/math_modeling/practice/pr4/img/mesh.png
+master/03_term/math_modeling/practice/pr4/img/temperature_history.png
+master/03_term/math_modeling/practice/pr4/img/temperature_maps.png
+master/03_term/math_modeling/practice/pr4/img/temperature_profiles.png
+master/03_term/math_modeling/practice/pr4/img/time_step.png
+master/03_term/math_modeling/practice/pr4/results/temperature.npz
+master/03_term/math_modeling/practice/pr4/Практическая работа №4-2.pdf
+master/03_term/neural_networks/lectures/lectures.pdf
+master/03_term/neural_networks/practice/pr2/train_data.csv
+master/03_term/neural_networks/practice/pr3/conditions.pdf
+master/03_term/neural_networks/practice/pr3/img/1.png
+master/03_term/neural_networks/practice/pr3/img/2.png
+master/03_term/neural_networks/practice/pr4/img/test_error_distribution.png
+master/03_term/neural_networks/practice/practices.pdf
+master/03_term/parallelism/lectures/text/1.pdf
+master/03_term/parallelism/lectures/text/2.pdf
+master/03_term/parallelism/lectures/text/3.pdf
+master/03_term/parallelism/lectures/text/4.pdf
+master/03_term/parallelism/lectures/text/5.pdf
+master/03_term/parallelism/lectures/text/6.pdf
+master/03_term/parallelism/lectures/text/7.pdf
+master/03_term/parallelism/lectures/text/8.pdf
+master/03_term/parallelism/practice/pr2/Figure_1.png
+master/03_term/parallelism/practice/pr4_2/Презентация к практике 4 часть 2.pdf
+master/03_term/parallelism/practice/pr5_1/Презентация к практике 5 часть 1.pdf
+master/03_term/projects_planning/exam/Вопросы на сессию.pdf
+master/03_term/projects_planning/practice/pr2/docs/Вариант 10.pdf
+master/03_term/projects_planning/practice/pr2/docs/УИТП МАГ ПР 2.pdf
+master/03_term/projects_planning/practice/pr2/пр2_Константинов_И_С.pdf
+master/03_term/projects_planning/practice/pr3/docs/УИТП МАГ ПР 3.pdf
+master/03_term/projects_planning/practice/pr3/пр3_Константинов_И_С.pdf
+master/03_term/projects_planning/practice/pr4/УИТП МАГ ПР 4.pdf
+master/03_term/projects_planning/practice/pr4/пр4_Константинов_И_С.pdf
+master/03_term/projects_planning/practice/pr5/pr5_text.pdf
+master/03_term/projects_planning/practice/pr6/pr_6_text.pdf
+thesis/bachelor/docs/План.pdf
+thesis/bachelor/docs/Титульник.pdf
+thesis/bachelor/pre_degree/docs/График.pdf
+thesis/bachelor/pre_degree/docs/Задание.pdf
+thesis/bachelor/pre_degree/docs/Титульник.pdf
+thesis/bachelor/presentation/Константинов_И_С.pdf
+thesis/bachelor/text/ВКР_Константинов_И_С.pdf

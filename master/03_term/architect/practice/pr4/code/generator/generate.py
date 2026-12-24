@@ -1,7 +1,7 @@
 """Генератор PIM -> PSM (Python + FastAPI + PostgreSQL).
 
 Читает model/pim.yaml, применяет правила трансформации и пишет артефакты в gen/.
-Запуск из корня проекта:  python generator/generate.py
+Запуск из корня проекта:  uv run --group api python generator/generate.py
 Вывод детерминирован: повторный запуск даёт побайтово тот же результат.
 """
 from __future__ import annotations

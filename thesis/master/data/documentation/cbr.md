@@ -4,12 +4,12 @@
 
 ## Пилот за октябрь и ноябрь 2026 года
 
-Команды выполняются из корня репозитория в окружении с `requests` и [зависимостями DuckDB](../../code/warehouse/requirements.txt).
+Выполните `uv sync --locked` в корне репозитория.
 
 ```sh
-.venv/bin/python thesis/master/code/collect_cbr.py --from 2026-10-01 --till 2026-11-30 \
+uv run python thesis/master/code/collect_cbr.py --from 2026-10-01 --till 2026-11-30 \
   --decision rsd_2026-10-23_20_01
-.venv/bin/python thesis/master/code/warehouse/load.py
+uv run python thesis/master/code/warehouse/load.py
 ```
 
 В `staging.cbr_observations` сохранено 42 значения ставки (`key_rate`), 42 официальных курса в рублях за доллар (`usd_rub`) и одно решение (`key_rate_decision`). Ставка в ответе за этот период везде равна 14% годовых. Банк России объявил решение о сохранении ставки 23 октября, в документе указано начало действия 26 октября. [Пресс-релиз](https://www.cbr.ru/press/pr/?file=23102026_133000key.htm) · [Решение Совета директоров](https://www.cbr.ru/rbr/dir_decisions/rsd_2026-10-23_20_01/)
@@ -39,7 +39,7 @@
 [Загрузчик](../../code/collect_cbr_monitoring.py) читает ссылки с официальной страницы и сохраняет четыре оригинальные книги: данные опросов, разбивку по группам предприятий, данные по главным управлениям и факторы инвестиционной активности. Запуск из корня репозитория в том же окружении, что и для ключевой ставки.
 
 ```sh
-.venv/bin/python thesis/master/code/collect_cbr_monitoring.py
+uv run python thesis/master/code/collect_cbr_monitoring.py
 ```
 
 Для каждого запуска создаётся каталог `data/raw/cbr_monitoring/<время запуска>/`. Книги сохраняются в формате XLSX с исходными именами. Рядом остаются копия каталога Банка России и `manifest.json` со ссылками, датами из каталога, временем скачивания и контрольными суммами SHA-256. При ошибке уже скачанные книги сохраняются, а попытка отмечается как `incomplete`. Книги можно открыть напрямую. Импорт кадровых рядов и ИБК в DuckDB пока остаётся отдельным этапом. [Каталог Банка России](https://www.cbr.ru/statistics/ddkp/mp/)

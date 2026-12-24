@@ -9,7 +9,7 @@
 Команда ниже показывает параметры без запроса к API. Для исторической пробы уберите `--plan`. Тогда будет отправлен один тарифицируемый запрос `GetDynamics`. Для недель указывайте понедельник и воскресенье, для месяцев — первый и последний день месяца. [Тарификация Search API](https://aistudio.yandex.ru/ru/docs/search-api/pricing)
 
 ```sh
-.venv/bin/python thesis/master/code/collect_wordstat.py --plan \
+uv run python thesis/master/code/collect_wordstat.py --plan \
   --phrase 'поиск работы' --region 213 --from 2026-09-07 --till 2026-09-20
 ```
 

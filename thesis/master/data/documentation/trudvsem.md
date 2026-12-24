@@ -4,12 +4,12 @@
 
 ## Самостоятельный запуск по стране
 
-Запускайте команды из корня репозитория в Python-окружении с `requests`. Если библиотеки ещё нет, выполните `.venv/bin/python -m pip install requests`. Сначала можно посмотреть охват и сделать короткий пробный запуск.
+Перед запуском выполните `uv sync --locked` в корне репозитория. Сначала можно посмотреть охват и сделать короткий пробный запуск.
 
 ```sh
-.venv/bin/python thesis/master/code/collect_russia.py --plan
-.venv/bin/python thesis/master/code/collect_russia.py --region 87 --region 49
-.venv/bin/python thesis/master/code/collect_russia.py
+uv run python thesis/master/code/collect_russia.py --plan
+uv run python thesis/master/code/collect_russia.py --region 87 --region 49
+uv run python thesis/master/code/collect_russia.py
 ```
 
 `--plan` читает локальный список и показывает регионы без запросов к API. `--region` ограничивает сбор выбранными кодами. Команда без параметров использует 90 кодов из [справочника](../reference/trudvsem_regions.tsv). Список взят из [справочника портала](https://opendata.trudvsem.ru/json/regions.json), полученного 6 декабря 2026 года. Особые территории и названия сохранены так, как их выдаёт портал. Байконур (`99`) в портал входит, для него есть отдельная выгрузка, поэтому он доступен через `--region 99`. [Каталог наборов данных](https://web-mbl-dev01.k8s.trudvsem.ru/opendata/datasets)
@@ -21,8 +21,8 @@
 Для контрольной выгрузки укажите `--strict`. С ним сборщик проверяет полноту на месте и переходит к диапазонам дат при первом дубле или другом сбое. Результат сравнивается со счётчиками API до и после сбора.
 
 ```sh
-.venv/bin/python thesis/master/code/collect_russia.py --region 87 --region 49 --strict
-.venv/bin/python thesis/master/code/warehouse/load.py
+uv run python thesis/master/code/collect_russia.py --region 87 --region 49 --strict
+uv run python thesis/master/code/warehouse/load.py
 ```
 
 Результаты лежат в `data/raw/trudvsem/_russia/<идентификатор>/manifest.json`. Попытки лежат в отдельных папках в том же запуске. В ежедневном режиме код 0 означает, что сбор завершился и данные готовы к проверке в БД, 1 — что часть запросов или контрольных ответов не прошла техническую проверку, 130 — что запуск остановлен. `Ctrl+C` прекращает назначать новые регионы и диапазоны. Сборщик сохраняет уже полученные ответы и завершает сводку. Для другого диска можно передать `--raw-dir /путь/к/raw`. Общероссийские запуски с одним каталогом RAW защищены от наложения.
@@ -32,9 +32,9 @@
 Из другого терминала можно посмотреть состояние один раз либо обновлять его каждые 15 секунд через `--follow`. Этот режим читает локальные манифесты и подходит для уже запущенной выгрузки. `Ctrl+C` в режиме просмотра закрывает только просмотр. `--retry` повторяет регионы, которые не завершились по манифесту. Для проверки конкретного региона, помеченного в DuckDB как частичный, можно указать его код через `--region`. Повтор сохраняется как отдельное наблюдение со своим временем.
 
 ```sh
-.venv/bin/python thesis/master/code/collect_russia.py --status
-.venv/bin/python thesis/master/code/collect_russia.py --status --follow
-.venv/bin/python thesis/master/code/collect_russia.py --retry /путь/к/manifest.json
+uv run python thesis/master/code/collect_russia.py --status
+uv run python thesis/master/code/collect_russia.py --status --follow
+uv run python thesis/master/code/collect_russia.py --retry /путь/к/manifest.json
 ```
 
 ### Ежедневный запуск на Mac
@@ -42,7 +42,7 @@
 Для одной команды достаточно `launchd`. Сначала измерьте длительность и объём первого общероссийского запуска, затем выберите время, когда Mac включён и есть сеть. Ниже пример для 02:00 по времени Mac. Скрипт создаёт конфигурацию, а `launchctl bootstrap` включает расписание под вашим пользователем. [Документация Apple](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html)
 
 ```sh
-plist="$(.venv/bin/python thesis/master/code/schedule_trudvsem.py --hour 2)"
+plist="$(uv run python thesis/master/code/schedule_trudvsem.py --hour 2)"
 plutil -lint "$plist"
 mkdir -p "$HOME/Library/LaunchAgents"
 agent="$HOME/Library/LaunchAgents/ru.university.thesis.trudvsem.plist"
@@ -64,9 +64,9 @@ launchctl bootout "gui/$(id -u)/ru.university.thesis.trudvsem"
 Команду можно запустить из корня репозитория в Python-окружении с `requests`.
 
 ```sh
-python thesis/master/code/collect_trudvsem.py --region 49
-python thesis/master/code/collect_trudvsem.py --region 87 --region 49
-python thesis/master/code/collect_trudvsem.py --regions-file regions.txt
+uv run python thesis/master/code/collect_trudvsem.py --region 49
+uv run python thesis/master/code/collect_trudvsem.py --region 87 --region 49
+uv run python thesis/master/code/collect_trudvsem.py --regions-file regions.txt
 ```
 
 Код `49` соответствует Магаданской области, `87` — Чукотскому автономному округу. Для `--regions-file` укажите по одному коду на строку. Допустимы пустые строки и комментарии после `#`. Для пробных выгрузок можно указать отдельный каталог через `--raw-dir`.
@@ -94,7 +94,7 @@ python thesis/master/code/collect_trudvsem.py --regions-file regions.txt
 ## Пилот по Москве и Московской области
 
 ```sh
-python thesis/master/code/pilot_trudvsem.py 77 50
+uv run python thesis/master/code/pilot_trudvsem.py 77 50
 ```
 
 Пилот запускается отдельно от основного сборщика и сохраняет результаты в `data/raw/trudvsem/_pilots/`. Для каждого региона он делит диапазоны `date_modify`, пока каждый диапазон не умещается в один ответ API. Границы соседних диапазонов разнесены на одну секунду. Скрипт проверяет, что даты из ответа входят в запрошенный диапазон и имеют ожидаемую точность до секунды.

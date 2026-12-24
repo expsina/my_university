@@ -22,3 +22,31 @@ library/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+
+# Local documents, figures, model outputs and notebook backups
+/.local-archive/
+*.[pP][dD][fF]
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.crtx
+*.gretl
+*.npz
+*.npy
+*.parquet
+*.duckdb
+*.pt
+*.pth
+*.pkl
+*.gz
+
+# Large datasets (>= 5 MB)
+/bachelor/07_term/applied_analytics/practice/pr5/login_logs.csv
+/bachelor/07_term/applied_analytics/practice/pr6/9_10_vis_d.csv
+/bachelor/07_term/applied_analytics/practice/pr6/data.csv
+/bachelor/07_term/applied_analytics/practice/pr6/final_d.csv
+/master/01_term/intellectual_technologies/datasets/mammoth.csv
+/master/01_term/intellectual_technologies/datasets/test.csv
+/master/03_term/data_mining/practice/pr4/geo_sent.csv
+/master/03_term/data_mining/practice/pr4/geo_train.csv
+/master/03_term/neural_networks/practice/pr2/train_data.csv

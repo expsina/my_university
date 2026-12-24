@@ -11,11 +11,11 @@
   3. блок titlepage в YAML-шапке самого .md    (на работу)
 Номер работы, если не задан, берётся из имени файла (pr3.md -> 3), год - текущий.
 
-    python3 build_pr.py pr3.md                 # -> _build/docx/...
-    python3 build_pr.py pr3.md -o out.docx
-    python3 build_pr.py pr3.md --no-title
+    uv run python build_pr.py pr3.md                 # -> _build/docx/...
+    uv run python build_pr.py pr3.md -o out.docx
+    uv run python build_pr.py pr3.md --no-title
 
-Нужно: pip install docxtpl docxcompose pyyaml
+Нужно: uv sync --locked
 Файлы reference.docx, gost.lua и title_template.docx лежат рядом со скриптом.
 """
 import argparse

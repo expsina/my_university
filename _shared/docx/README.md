@@ -5,7 +5,7 @@
 Если в оболочке уже есть алиас `pr`, он продолжит работать через прежний `_shared/build_pr.py`. Для новой настройки добавьте в `~/.zshrc` строку ниже и откройте новый терминал.
 
 ```sh
-alias pr='~/university/.venv/bin/python ~/university/_shared/build_pr.py'
+alias pr='uv run --project ~/university python ~/university/_shared/build_pr.py'
 ```
 
 ## Сборка документа
