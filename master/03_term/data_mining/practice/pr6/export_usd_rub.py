@@ -1,5 +1,3 @@
-"""Выгружает официальный курс USD/RUB Банка России в CSV для PolyAnalyst."""
-
 import argparse
 import csv
 from datetime import date, datetime

@@ -18,6 +18,8 @@ library/
 /master/*/*/data/
 /thesis/bachelor/docs/
 /thesis/master/docs/
+/admission/phd/docs/
+/admission/phd/portfolio/private/
 /_build/
 .ipynb_checkpoints/
 __pycache__/
